@@ -1,4 +1,4 @@
-Project Overview
+Project Overview:
 This project demonstrates the setup, layout, and evaluation of three network designs created in GNS3, each structured differently to observe and compare networking behavior.
 
 🔹 1. Simple LAN
